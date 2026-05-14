@@ -1,0 +1,3 @@
+# Python 3.10+
+# AEAD for Approach B (ChaCha20-Poly1305); well-reviewed primitives from cryptography.
+cryptography>=42.0.0
